@@ -8,6 +8,8 @@
 
 <p align="center"><img src="figures/bundle_contract.png" width="88%" alt="Bundle contract"></p>
 
+*Source code is kept private and is available on request.*
+
 ## 1. The contract
 
 | File | Role |
